@@ -8,6 +8,10 @@ non-obvious why. The commit body is the detail; this file is the skim layer.
 Short hashes are optional and get backfilled; never block a commit on one. Merge commits are
 folded into the change they landed rather than given their own entry.
 
+## 2026-12-16
+
+- **Lathe wears the VX title bar.** Pinned to WAVdesk main 553abf6d and vacant-labs main 8b0960bc: in the VX skin the main window, Settings and About draw the VX Popup Window bar, frame and X as WAVdesk's windows do (other skins unchanged); with them every shared-window change since 7633b6e7 (a month of WAVdesk and Etch rounds).
+
 ## 2026-11-22
 
 - Version 0.1.12: built on WAVdesk main 7633b6e7 (the 0.3.13 code: the status bar at every width, prompts keep their spaces, Etch's S9 names in the chop) and vacant-labs main fd172512 (Etch's warp fixes, XTC look, middle-drag zoom; vpf's TextField Space). No Lathe changes of its own beyond the retired Windows installer.
