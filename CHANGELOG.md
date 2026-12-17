@@ -10,6 +10,7 @@ folded into the change they landed rather than given their own entry.
 
 ## 2026-12-16
 
+- Version 0.1.13.
 - **The WAVdesk pin moves to main 4f431755.** Lathe builds on the commit WAVdesk releases from (tools beside a long Uncompress, the VX search caret); neither change is in a window Lathe shows, so nothing looks different.
 - **The pins move to WAVdesk main 3ed26cd8 and vacant-labs main 0d3f728e.** Lathe builds on the same shell and Etch as the current WAVdesk (the Duplicates, Trim Silence and Settings polish in the shared windows).
 - **Lathe wears the VX title bar.** Pinned to WAVdesk main 553abf6d and vacant-labs main 8b0960bc: in the VX skin the main window, Settings and About draw the VX Popup Window bar, frame and X as WAVdesk's windows do (other skins unchanged); with them every shared-window change since 7633b6e7 (a month of WAVdesk and Etch rounds).
