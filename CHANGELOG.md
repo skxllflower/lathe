@@ -10,6 +10,7 @@ folded into the change they landed rather than given their own entry.
 
 ## 2026-12-19
 
+- Pins move to vacant-labs 93ab8303 and wavdesk 8f51786f (shared fixes; nothing of Lathe's own changes).
 - The shared shell and Etch move to the newest heads (vacant-labs a923d82c, wavdesk da466100): VX sliders drawn as the VX fader, menu and tooltip fixes from WAVdesk's round.
 
 ## 2026-12-18
