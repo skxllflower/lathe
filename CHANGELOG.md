@@ -8,6 +8,10 @@ non-obvious why. The commit body is the detail; this file is the skim layer.
 Short hashes are optional and get backfilled; never block a commit on one. Merge commits are
 folded into the change they landed rather than given their own entry.
 
+## 2026-12-20
+
+- Pins move to vacant-labs 1a110af4 and wavdesk 38fa8901 (shared fixes; nothing of Lathe's own changes).
+
 ## 2026-12-19
 
 - Version 0.2.0 (not released yet; a second-decimal bump for the round). Pins: vacant-labs f8427faf (Etch 0.2.0), wavdesk b4da1973 (WAVdesk 0.5.0).
