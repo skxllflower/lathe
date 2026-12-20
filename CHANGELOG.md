@@ -10,7 +10,7 @@ folded into the change they landed rather than given their own entry.
 
 ## 2026-12-19
 
-- Version 0.1.14 (not released yet). Pins: vacant-labs c2f1ec91 (Etch 0.1.17), wavdesk ebc3944e (WAVdesk 0.4.2).
+- Version 0.2.0 (not released yet; a second-decimal bump for the round). Pins: vacant-labs f8427faf (Etch 0.2.0), wavdesk b4da1973 (WAVdesk 0.5.0).
 - Pins move to vacant-labs 93ab8303 and wavdesk 8f51786f (shared fixes; nothing of Lathe's own changes).
 - The shared shell and Etch move to the newest heads (vacant-labs a923d82c, wavdesk da466100): VX sliders drawn as the VX fader, menu and tooltip fixes from WAVdesk's round.
 
