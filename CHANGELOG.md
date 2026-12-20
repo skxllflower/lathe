@@ -8,6 +8,10 @@ non-obvious why. The commit body is the detail; this file is the skim layer.
 Short hashes are optional and get backfilled; never block a commit on one. Merge commits are
 folded into the change they landed rather than given their own entry.
 
+## 2026-12-19
+
+- The shared shell and Etch move to the newest heads (vacant-labs a923d82c, wavdesk da466100): VX sliders drawn as the VX fader, menu and tooltip fixes from WAVdesk's round.
+
 ## 2026-12-18
 
 - **The Mac and Windows icon is black and white, as Etch's.** icon.icns and icon.ico (and source.svg) move from the #141414 ground and #e5e5e5 shapes to #000000 and #ffffff, every grey in between mapped in proportion so edges and accents keep their place. On macOS 26 the Dock showed the #141414 icons greyer than Etch's black one; the five suite icons now share one ground.
